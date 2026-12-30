@@ -123,6 +123,7 @@ Themes that travel across your whole terminal stack.
 - [Nord](https://github.com/nordtheme/nord) — An arctic, north-bluish colour palette. Clean and icy.
 - [Dracula](https://github.com/dracula/dracula-theme) — A dark theme with vivid colours. One of the most ported themes in existence.
 - [base16](https://github.com/tinted-theming/home) — A framework for building consistent themes across hundreds of apps.
+- [Gallery Zero](https://github.com/BigCactusLabs/gallery-zero) — 56 artist-inspired colour schemes with browser previews for macOS Terminal, Ghostty, iTerm2, kitty, and more.
 
 ## Showcases & Inspiration
 
