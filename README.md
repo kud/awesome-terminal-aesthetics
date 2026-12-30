@@ -33,6 +33,7 @@ Build full terminal UIs with great ergonomics.
 - [Bubble Tea](https://github.com/charmbracelet/bubbletea) `go` — Elm-inspired TUI framework. Clean architecture, part of the Charm ecosystem.
 - [tview](https://github.com/rivo/tview) `go` — Rich widget library built on tcell. Tables, forms, modals — all polished.
 - [Ink](https://github.com/vadimdemedes/ink) `ts` — React for CLIs. Components, hooks, and the full React mental model in your terminal.
+- [InkUI](https://github.com/kamlesh723/InkUI) `ts` — Copy-paste TypeScript components and hooks for Ink, shadcn/ui-style, with live browser previews.
 - [OpenTUI](https://github.com/OpenTUI/opentui) `ts` — High-performance terminal rendering with a focus on visual fidelity.
 - [blessed](https://github.com/chjj/blessed) `js` — A curses-like library for Node.js with a high-level terminal interface.
 
